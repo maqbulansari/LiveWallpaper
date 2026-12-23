@@ -14,8 +14,14 @@ A lightweight, 100% native macOS Menu Bar live wallpaper application built in Sw
 
 ## 🚀 Quick Start
 
-### 1. Launch the App
-To start the app right now, open Terminal in this directory and run:
+### 1. Build the App
+The app bundle is not included in the repository. Open Terminal in this directory and build it first:
+```bash
+./scripts/build_app.sh
+```
+
+### 2. Launch the App
+After the build completes, run:
 ```bash
 open build/LiveWallpaper.app
 ```
